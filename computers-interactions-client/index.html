@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>computers-interactions-front</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="buttons">
+        <button id="buttonRoleOne">I'm role one</button>
+        <button id="buttonRoleTwo">I'm role two</button>
+      </div>
+
+      <div class="splashScreen">
+        <div class="logo">
+          <span class="text text-empty">
+            .................................................
+          </span>
+          <span class="text text-empty">
+            .................................................
+          </span>
+          <span class="text text-empty">
+            .....................+@@@@@=.....................
+          </span>
+          <span class="text text-empty">
+            ....................#@@@@@@@+....................
+          </span>
+          <span class="text text-empty">
+            ...................#@@@@@@@@@*...................
+          </span>
+          <span class="text text-empty">
+            ..................*@@@@@@@@@@@+..................
+          </span>
+          <span class="text text-empty">
+            .................+@@@@@@@@@@@@@=.................
+          </span>
+          <span class="text text-empty">
+            ................+@@@@@@@@@@@@@@@=................
+          </span>
+          <span class="text text-empty">
+            ...............=@@@@@@@@@@@@@@@@@=...............
+          </span>
+          <span class="text text-empty">
+            ..............=@@@@@@@@@@@@@@@@@@@-..............
+          </span>
+          <span class="text text-empty">
+            .............-@@@@@@@@@@#%@@@@@@@@@:.............
+          </span>
+          <span class="text text-empty">
+            ............-@@@@@@@@@%...#@@@@@@@@@:............
+          </span>
+          <span class="text text-empty">
+            ...........:@@@@@@@@@=.....-@@@@@@@@@:...........
+          </span>
+          <span class="text text-empty">
+            ...........%@@@@@@@@=.......-@@@@@@@@%...........
+          </span>
+          <span class="text text-empty">
+            ..........@@@@@@@@@+.........-@@@@@@@@@..........
+          </span>
+          <span class="text text-empty">
+            .........%@@@@@@@@#...........*@@@@@@@@%.........
+          </span>
+          <span class="text text-empty">
+            ........#@@@@@@@@@=...........-@@@@@@@@@#........
+          </span>
+          <span class="text text-empty">
+            .......%@@@@@@@@@@+...........=@@@@@@@@@@#.......
+          </span>
+          <span class="text text-empty">
+            ......%@@@@@@@@@@@@:..........@@@@@@@@@@@@@......
+          </span>
+          <span class="text text-empty">
+            .....*@@@@@@@@@@@@@@#:......*@@@@@@@@@@@@@@#.....
+          </span>
+          <span class="text text-empty">
+            ....*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*....
+          </span>
+          <span class="text text-empty">
+            ...*@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*...
+          </span>
+          <span class="text text-empty">
+            ..:@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@:..
+          </span>
+          <span class="text text-empty">
+            ...%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%...
+          </span>
+          <span class="text text-empty">
+            ....-%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%-....
+          </span>
+          <span class="text text-empty">
+            .................................................
+          </span>
+          <span class="text text-empty">
+            .................................................
+          </span>
+        </div>
+        <span class="text text-full">TETHYS INDUSTRIES</span>
+      </div>
+
+      <div class="experience">
+        <div class="header">
+          <div class="bloc bloc-full bloc-h-24"></div>
+          <div class="header-datas">
+            <div class="data">
+              <span class="text text-empty data-title">> GROUP:</span>
+              <span class="text text-full">TETHYS INDUSTRIES</span>
+            </div>
+            <div class="data">
+              <span class="text text-empty data-title">> SYSTEM:</span>
+              <span class="text text-full">DEUCALION</span>
+            </div>
+            <div class="data">
+              <span class="text text-empty data-title">> RUNNING PROGRAM:</span>
+              <span class="text text-full" id="headerProgramName"
+                >WHITESAIL</span
+              >
+            </div>
+            <div class="data">
+              <span class="text text-empty data-title">> MACHINE ID:</span>
+              <span class="text text-full" id="headerId">03.657.831.25</span>
+            </div>
+            <div class="data">
+              <span class="text text-empty data-title">> SYSTEM STATUS:</span>
+              <span class="text text-full" id="headerStatus">RUNNING</span>
+            </div>
+            <div class="data">
+              <span class="text text-empty">> DATE:</span>
+              <span class="text text-full">22.10.2047</span>
+            </div>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content-left">
+            <div class="zone zone-h-full">
+              <span class="text text-full zone-title" id="logsZoneTitle"
+                >DEUCALION LOGS FOR WHITESAIL:</span
+              >
+              <div id="chat" class="chat"></div>
+            </div>
+          </div>
+          <div class="content-right">
+            <div class="right-col-1">
+              <div class="zone">
+                <span class="text text-full zone-title">SYSTEM LOCATION</span>
+                <div class="map">
+                  <div class="data data-between">
+                    <div class="text text-empty data-title">
+                      > ZONE OPERATING:
+                    </div>
+                    <div class="text text-full">SANTA AGUEDA</div>
+                  </div>
+                  <div class="data data-between">
+                    <div class="text text-empty data-title">> COORDINATES:</div>
+                    <div class="text text-full">-18.273123, -58.501210</div>
+                  </div>
+                  <!-- <div class="map-visual">
+                      <span class="map-line text text-empty"
+                        >. . . . . . .|. . . . . . . . . . . . . . . . . . . . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . . . . .|.#######. . . . . . . . . . . . . . . . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . . . . .|. .#### . . . ####. . .###############. .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . ########.|##. ##. . . ######################### . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . #######|##. . . . ######################. . . . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . .######|# . . . . ################### . . . . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . . ### .| . . . .#####. ##############. # . . . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . . . ###|# . . . .#######. ##########. . . . . . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >-------------X-------------------------------------------</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . . . . #|### . . . .#### # . . . . . ##### . . . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . . . . #|# . . . . . ##. . . . . . . . ### .#. . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . . . . #|. . . . . . . . . . . . . . . . . . . . .
+                        .</span
+                      >
+                      <span class="map-line text text-empty"
+                        >. . . . . . .|. . . . . . . . . . . . . . . . . . . . .
+                        .</span
+                      >
+                    </div> -->
+                </div>
+              </div>
+              <div class="zone">
+                <span class="text text-full zone-title"
+                  >MAIN WATER RESERVOIRS</span
+                >
+
+                <!-- Water reserve column -->
+                <div class="water-reserve">
+                  <div class="water-reserve-col">
+                    <!-- Tanks -->
+                    <div class="tank" id="tank-1">
+                      <div class="tank-up tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content">
+                          <div class="data data-between">
+                            <div class="text text-empty data-title">
+                              TANK CR0-1206
+                            </div>
+                            <div class="text text-empty tank-status">OK</div>
+                          </div>
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-top-fill"
+                              style="width: 73%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-top-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                      <div class="tank-separation">
+                        <div class="bloc bloc-full bloc-h-2"></div>
+                      </div>
+                      <div class="tank-down tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content tank-content-bottom">
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-bottom-fill"
+                              style="width: 68%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-bottom-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="tank" id="tank-2">
+                      <div class="tank-up tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content">
+                          <div class="data data-between">
+                            <div class="text text-empty data-title">
+                              TANK CR8-9897
+                            </div>
+                            <div class="text text-empty tank-status">OK</div>
+                          </div>
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-top-fill"
+                              style="width: 88%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-top-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                      <div class="tank-separation">
+                        <div class="bloc bloc-full bloc-h-2"></div>
+                      </div>
+                      <div class="tank-down tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content tank-content-bottom">
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-bottom-fill"
+                              style="width: 91%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-bottom-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="tank" id="tank-3">
+                      <div class="tank-up tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content">
+                          <div class="data data-between">
+                            <div class="text text-empty data-title">
+                              TANK CR5-7531
+                            </div>
+                            <div class="text text-empty tank-status">OK</div>
+                          </div>
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-top-fill"
+                              style="width: 48%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-top-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                      <div class="tank-separation">
+                        <div class="bloc bloc-full bloc-h-2"></div>
+                      </div>
+                      <div class="tank-down tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content tank-content-bottom">
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-bottom-fill"
+                              style="width: 36%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-bottom-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Water reserve column 2 -->
+                  <div class="water-reserve-col">
+                    <!-- Tanks -->
+                    <div class="tank" id="tank-4">
+                      <div class="tank-up tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content">
+                          <div class="data data-between">
+                            <div class="text text-empty data-title">
+                              TANK CR1-2106
+                            </div>
+                            <div class="text text-empty tank-status">OK</div>
+                          </div>
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-top-fill"
+                              style="width: 81%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-top-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                      <div class="tank-separation">
+                        <div class="bloc bloc-full bloc-h-2"></div>
+                      </div>
+                      <div class="tank-down tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content tank-content-bottom">
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-bottom-fill"
+                              style="width: 83%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-bottom-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="tank" id="tank-5">
+                      <div class="tank-up tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content">
+                          <div class="data data-between">
+                            <div class="text text-empty data-title">
+                              TANK CR0-1207
+                            </div>
+                            <div class="text text-empty tank-status">OK</div>
+                          </div>
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-top-fill"
+                              style="width: 65%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-top-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                      <div class="tank-separation">
+                        <div class="bloc bloc-full bloc-h-2"></div>
+                      </div>
+                      <div class="tank-down tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content tank-content-bottom">
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-bottom-fill"
+                              style="width: 61%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-bottom-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="tank" id="tank-6">
+                      <div class="tank-up tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content">
+                          <div class="data data-between">
+                            <div class="text text-empty data-title">
+                              TANK CR0-1208
+                            </div>
+                            <div class="text text-empty tank-status">OK</div>
+                          </div>
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-top-fill"
+                              style="width: 36%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-top-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                      <div class="tank-separation">
+                        <div class="bloc bloc-full bloc-h-2"></div>
+                      </div>
+                      <div class="tank-down tank-section">
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                        <div class="tank-content tank-content-bottom">
+                          <div class="tank-level">
+                            <div
+                              class="bloc bloc-h-32 tank-bottom-fill"
+                              style="width: 63%"
+                            ></div>
+                            <div
+                              class="bloc-empty bloc-h-32 tank-bottom-empty"
+                              style="flex-grow: 1"
+                            ></div>
+                          </div>
+                        </div>
+                        <div class="tank-side">
+                          <div class="text text-empty">|</div>
+                          <div class="text text-empty">|</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="right-col-2">
+              <div class="zone">
+                <span class="text text-full zone-title"
+                  >LOCAL POPULATION EVOLUTION</span
+                >
+                <div class="pop-graph">
+                  <div class="data data-between">
+                    <div class="text text-empty data-title">
+                      > AVERAGE LOSSES PER DAY:
+                    </div>
+                    <div class="text text-full">50,123.07</div>
+                  </div>
+                  <div class="data data-between">
+                    <div class="text text-empty data-title">> SEVERITY:</div>
+                    <div class="text text-full">MEDIUM</div>
+                  </div>
+                  <div class="data data-between">
+                    <div class="text text-empty data-title">
+                      > STABILIZATION CONFIDENCE RATE:
+                    </div>
+                    <div class="text text-full">HIGH</div>
+                  </div>
+
+                  <div class="pop-graph-chart">
+                    <div class="chart-y-axis">
+                      <div class="text text-empty">12.0</div>
+                      <div class="text text-empty">11.9</div>
+                      <div class="text text-empty">11.8</div>
+                      <div class="text text-empty">11.7</div>
+                    </div>
+                    <div class="chart-content">
+                      <div class="chart-visual">
+                        <div class="bloc bloc-w-28" style="height: 100%"></div>
+                        <div class="bloc bloc-w-28" style="height: 97%"></div>
+                        <div class="bloc bloc-w-28" style="height: 89%"></div>
+                        <div class="bloc bloc-w-28" style="height: 75%"></div>
+                        <div class="bloc bloc-w-28" style="height: 73%"></div>
+                        <div class="bloc bloc-w-28" style="height: 61%"></div>
+                        <div class="bloc bloc-w-28" style="height: 47%"></div>
+                        <div
+                          class="bloc-empty bloc-w-28"
+                          style="height: 47%"
+                        ></div>
+                        <div
+                          class="bloc-empty bloc-w-28"
+                          style="height: 47%"
+                        ></div>
+                        <div
+                          class="bloc-empty bloc-w-28"
+                          style="height: 46%"
+                        ></div>
+                      </div>
+                      <div class="chart-x-axis">
+                        <div class="text text-empty">J-7</div>
+                        <div class="text text-empty">J-6</div>
+                        <div class="text text-empty">J-5</div>
+                        <div class="text text-empty">J-4</div>
+                        <div class="text text-empty">J-3</div>
+                        <div class="text text-empty">J-2</div>
+                        <div class="text text-empty">J-1</div>
+                        <div class="text text-empty">J-0</div>
+                        <div class="text text-empty">J+1</div>
+                        <div class="text text-empty">J+2</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

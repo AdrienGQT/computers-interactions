@@ -1,0 +1,101 @@
+[
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 1000,
+    "data": {
+      "message": "INITIALISATION PROTOCOLE QUOTIDIEN",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 1000,
+    "data": {
+      "message": "DATE: 25/09/2048",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 1000,
+    "data": {
+      "message": "CHARGEMENT DOSSIERS JOURNALIERS...",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 1000,
+    "data": {
+      "message": " >",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 1000,
+    "data": {
+      "message": "CONFIRMATION CONNEXION",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 1000,
+    "data": {
+      "message": "SYNCHRONISATION EN COURS...",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 3000,
+    "data": {
+      "message": "SYNCHRONISATION TERMINÉE",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 1000,
+    "data": {
+      "message": "4,862 DOSSIERS EN ATTENTE DE TRAITEMENT",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 1000,
+    "data": {
+      "message": " >",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 1000,
+    "data": {
+      "message": "Début du protocole de traitement des dossiers",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 1000,
+    "data": {
+      "message": "Dossier n° 1/4,862",
+      "style": "empty"
+    }
+  }
+]

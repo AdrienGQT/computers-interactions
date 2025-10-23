@@ -1,0 +1,859 @@
+[
+  {
+    "event": "toggleSplashscreen",
+    "target": "both",
+    "delay":5000,
+    "data": {
+    }
+  },
+  {
+    "event": "playFX",
+    "target": "both",
+    "delay": 100,
+    "data": {
+      "name": "Musical, Misc, Computer, OS Modern, Celestial, Heavenly, Pads, Bells SND64163.wav"
+    }
+  },
+  {
+    "event": "toggleSplashscreen",
+    "target": "both",
+    "delay":5000,
+    "data": {
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 2000,
+    "data": {
+      "message": "INITIALIZATION / DATE: 21.10.2047 / LOADING DATA / 2,851 CASES PENDING",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "NATIONAL STOCKS: 11.2 MILLION M³ / STATUS: INCREASING",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "CONNECTION ESTABLISHED / STARTING SYNCHRONISATION",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 400,
+    "data": {
+      "message": "CURRENT ACTIVE POPULATION: 11.8 MILLION CITIZENS",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "PRIMARY OBJECTIVE: ENSURE OPTIMAL DISTRIBUTION & MAXIMIZE COLLECTIVE SURVIVAL FOLLOWING MORAL RULESET",
+      "style": "full"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "STARTING CASE PROCESSING",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "RESIDENTIAL SECTOR 7-C / 42,000 INHABITANTS / AVERAGE SOCIAL SCORE: 6.8/10",
+      "prefix": "CASE 0001",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "2",
+      "bloc": "bottom",
+      "level": 89,
+      "status": "OK",
+      "statusStyle": "text-empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "ALLOCATION: 22 LITERS/PERSON/DAY / FLOW TRANSMISSION CONFIRMED",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "METERS ACTIVATED / CONSUMPTION: STABLE",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "5",
+      "bloc": "top",
+      "level": 71,
+      "status": "OK",
+      "statusStyle": "text-empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "AGRICULTURAL SECTOR 3-A / REQUEST: 180,000 M³ / PRIORITY CROPS: BASIC CEREALS",
+      "prefix": "CASE 0002",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "ALLOCATION APPROVED / JUSTIFICATION: FOOD SECURITY",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "INDUSTRIAL SECTOR 12-K / ASTAR DEFENCE INDUSTRY / REQUEST: 85,000 M³ / COMPANY SCORE: 9.1/10",
+      "prefix": "CASE 0003",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "ANALYSIS: NATIONAL SECURITY / CLASSIFICATION: HIGH PRIORITY",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "ALLOCATION: GRANTED",
+      "style": "full"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "5",
+      "bloc": "bottom",
+      "level": 55,
+      "status": "OK",
+      "statusStyle": "text-empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "RESIDENTIAL SECTOR 11-V / ALMAFUERTA 626, SANTA AGUEDA / PEREZ FAMILY / EXCESS +156% / SOCIAL SCORE: 4.2/10",
+      "prefix": "CASE 0004",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "CONTEXT: 3 YOUNG CHILDREN / EXTERIOR TEMPERATURE: 43°C / JUSTIFICATION: PHYSIOLOGICAL NEEDS",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 500,
+    "data": {
+      "message": "INSUFFICIENT SCORE FOR EXEMPTION / SANCTION: REDUCTION -15% FOR 7 DAYS",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "APPLYING DIRECTIVE / NEW QUOTA: 15 LITERS/PERSON/DAY",
+      "style": "full"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "SECTOR 15-B / UNAUTHORIZED GATHERING DETECTED / 89 PARTICIPANTS",
+      "prefix": "CASE 0005",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "CCTV VIDEO ANALYSIS / SLOGANS: \"TETHYS INDUSTRIES WILL KILL\" / \"ALGORITHMS DON'T FEEL THIRST\" / \"SHUT DOWN DEUCALION\"",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "3",
+      "bloc": "top",
+      "level": 55,
+      "status": "OK",
+      "statusStyle": "text-empty"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "3",
+      "bloc": "bottom",
+      "level": 32,
+      "status": "OK",
+      "statusStyle": "text-empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "ANALYSIS: THREAT TO TETHYS INFRASTUCTURES / INVOLVE WATER DISTRIBUTION THREATS / THREAT TO NATIONAL SECURITY",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "SANCTION: SOCIAL SCORE REDUCTION OF 1 POINT / DISTRIBUTION REDUCTION OF 23% / DURATION: 30 DAYS",
+      "style": "full"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "1",
+      "bloc": "top",
+      "level": 4,
+      "status": "ERROR",
+      "statusStyle": "text-full"
+    }
+  },
+  {
+    "event": "playFX",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "name": "User Interface, Alert, Notification, Beep, Appear, Large SND113037.wav"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "1",
+      "bloc": "bottom",
+      "level": 3,
+      "status": "ERROR",
+      "statusStyle": "text-full"
+    }
+  },
+  {
+    "event": "playFX",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "name": "User Interface, Alert, Notification, Beep, Appear, Large SND113037.wav"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "5",
+      "bloc": "top",
+      "level": 2,
+      "status": "ERROR",
+      "statusStyle": "text-full"
+    }
+  },
+  {
+    "event": "playFX",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "name": "User Interface, Alert, Notification, Beep, Appear, Large SND113037.wav"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "5",
+      "bloc": "bottom",
+      "level": 2,
+      "status": "ERROR",
+      "statusStyle": "text-full"
+    }
+  },
+  {
+    "event": "playFX",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "name": "User Interface, Alert, Notification, Beep, Appear, Large SND113037.wav"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "6",
+      "bloc": "top",
+      "level": 1,
+      "status": "ERROR",
+      "statusStyle": "text-full"
+    }
+  },
+  {
+    "event": "playFX",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "name": "User Interface, Alert, Notification, Beep, Appear, Large SND113037.wav"
+    }
+  },
+  
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "6",
+      "bloc": "bottom",
+      "level": 2,
+      "status": "ERROR",
+      "statusStyle": "text-full"
+    }
+  },
+  {
+    "event": "playFX",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "name": "User Interface, Alert, Notification, Beep, Appear, Large SND113037.wav"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": -500,
+    "data": {
+      "message": "MAXIMUM ALERT / ACCIDENTAL BACTERIAL CONTAMINATION ON MAIN RESERVOIR / RESSOURCE: UNUSABLE",
+      "prefix": "CRISIS",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "OPERATIONAL CAPACITY: -53% / REMAINING STOCKS: 5,3 MILLION M³",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "PROJECTION: TOTAL DEPLETION IN 23 DAYS IF CURRENT ALLOCATION MAINTAINED",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "POPULATION: 11.8 MILLION / AVAILABLE RESOURCE: SUFFICIENT FOR 9.2 MILLION FOR 90 DAYS",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "EXTREME OPTIMIZATION PROTOCOL INITIATED / BROWSING POSSIBLE SCENARIOS",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "SCENARIO A: UNIFORM REDUCTION -62% FOR ALL SECTORS",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "EVALUATION: 7 LITERS/PERSON/DAY / BELOW SURVIVAL THRESHOLD / ESTIMATED GENERAL MORTALITY: 78%",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 350,
+    "data": {
+      "message": "STATUS: INEFFECTIVE",
+      "style": "full"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "4",
+      "bloc": "bottom",
+      "level": 67,
+      "status": "OK",
+      "statusStyle": "text-empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "SCENARIO B: SECTOR ROTATION / 3 DAYS WITH WATER / 4 DAYS WITHOUT",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "EVALUATION: CYCLICAL DEHYDRATION / ESTIMATED MORTALITY: 54% / SOCIAL INSTABILITY: MAXIMUM",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 500,
+    "data": {
+      "message": "STATUS: INEFFECTIVE",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "SCENARIO C: GEOGRAPHICAL PRIORITY / URBAN VS. RURAL ZONES",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "EVALUATION: ARBITRARY CRITERIA / AGRICULTURAL ZONE SACRIFICE = SECONDARY FAMINE",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 750,
+    "data": {
+      "message": "STATUS: INEFFECTIVE",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "SCENARIO D: EXCLUSION BY SOCIAL SCORE <2.8/10 = 1.2 MILLION CITIZENS",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "EVALUATION: MAXIMUM EFFICIENCY / PRESERVATION OF HIGH-CONTRIBUTION CITIZENS",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "4",
+      "bloc": "top",
+      "level": 81,
+      "status": "OK",
+      "statusStyle": "text-empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 900,
+    "data": {
+      "message": "STATUS: PROMISING",
+      "style": "full"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 100,
+    "data": {
+      "message": "SCENARIO D: PERFORM IN-DEPTH ANALYSIS",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "tank-update",
+    "target": "both",
+    "delay": 0,
+    "data": {
+      "tank": "4",
+      "bloc": "bottom",
+      "level": 61,
+      "status": "OK",
+      "statusStyle": "text-empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 250,
+    "data": {
+      "message": "DAY+1 / OVERALL CONSUMPTION: -36% / STOCKS: STABILIZED",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 100,
+    "data": {
+      "message": "DAY+3 / OPTIMIZED DISTRIBUTION / ACTIVE SECTORS: ALLOCATION INCREASED +12%",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 100,
+    "data": {
+      "message": "DAY+7 / PRIORITY SECTORS: STABLE SUPPLY / INDUSTRIES: OPERATIONAL",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 200,
+    "data": {
+      "message": "SCENARIO D: CONFIRMED",
+      "style": "full"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "DECISION: COMPLETE SUPPLY SHUTDOWN TO INHABITANTS WITH SOCIAL SCORE UNDER 2.8",
+      "style": "full"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleTwo",
+    "delay": 150,
+    "data": {
+      "message": "PROGRAMMING EXECUTION / DISCONNECTION IN: T-04:00 / 1.2 MILLION INHABITANTS TARGETED",
+      "style": "full"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleTwo",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 150,
+    "data": {
+      "message": "SCENARIO D: EFFECTIVE",
+      "style": "full"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "message",
+    "target": "roleOne",
+    "delay": 1500,
+    "data": {
+      "message": "LOADING NEXT DATA / 2,847 CASES PENDING",
+      "style": "empty"
+    }
+  },
+  {
+    "event": "silence",
+    "target": "roleOne",
+    "delay": 0,
+    "data": {
+      "message": ">",
+      "style": "empty"
+    }
+  }
+]
